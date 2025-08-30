@@ -2,6 +2,7 @@
 using namespace std;
 char ar[12];
 //commit
+//push
 int main()
 {
 	int k;
