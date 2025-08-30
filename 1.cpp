@@ -1,6 +1,7 @@
 #include<bits/stdc++.h>
 using namespace std;
 char ar[12];
+//commit
 int main()
 {
 	int k;
